@@ -1,0 +1,8 @@
+# 비밀정보 - 절대 커밋 금지
+.env
+data/
+*.log
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
